@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#faf7f2] text-gray-800 font-sans;
+}
+.container {
+  max-width: 1100px;
+}

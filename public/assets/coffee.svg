@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="100%" height="100%" fill="#fff8f0"/>
+  <g transform="translate(50,30)">
+    <ellipse cx="220" cy="220" rx="160" ry="90" fill="#ffdca8"/>
+    <rect x="150" y="80" width="220" height="140" rx="40" fill="#7c4a2f"/>
+    <rect x="360" y="120" width="80" height="60" rx="20" fill="#7c4a2f"/>
+    <text x="40" y="360" font-size="28" fill="#7c4a2f">Cappuccino</text>
+  </g>
+</svg>

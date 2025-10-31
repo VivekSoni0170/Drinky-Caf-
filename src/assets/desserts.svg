@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="100%" height="100%" fill="#fff6fb"/>
+  <g transform="translate(40,20)">
+    <rect x="160" y="90" width="220" height="160" rx="20" fill="#7c4a2f"/>
+    <circle cx="260" cy="120" r="20" fill="#f59e0b"/>
+    <text x="40" y="360" font-size="28" fill="#7c4a2f">Chocolate Cake</text>
+  </g>
+</svg>
